@@ -1,0 +1,5 @@
+{
+  "images": ["images/slide-1.jpg", "images/slide-2.jpg"],
+  "targets": ["instagram", "tiktok"],
+  "tiktok_cover_index": 1
+}

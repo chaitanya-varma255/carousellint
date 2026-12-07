@@ -1,0 +1,4 @@
+include .env.example
+include .github/workflows/tests.yml
+recursive-include examples *.json *.py *.jpg
+recursive-include tests *.py
